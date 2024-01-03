@@ -1,4 +1,4 @@
-Cahier des Charges pour "M. Calculette" - Application de Calculatrice Personnalisée
+
 
 1. Objectif du Projet :
  - Développer une application de calculatrice personnalisée pour M. Calculette, lui permettant d'effectuer une variété d'opérations mathématiques, tout en offrant un design unique et attractif.
